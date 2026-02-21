@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Liste de cadeaux d'anniversaire</title>
+
+  <style>
+  body {
+    font-family: Arial, sans-serif;
+    background: #f4f6f9;
+    margin: 0;
+    padding: 0;
+  }
+
+  header {
+    background: #4CAF50;
+    color: white;
+    text-align: center;
+    padding: 1.5em 1em;
+  }
+
+  /* ⭐ MOSAÏQUE */
+  .container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 1.5em;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 1.5em;
+  }
+
+  .gift-card {
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    padding: 1em;
+    text-align: center;
+    transition: transform 0.2s ease;
+  }
+
+  .gift-card:hover {
+    transform: translateY(-4px);
+  }
+
+  /* ⭐ Images carrées uniformes */
+  .gift-card img {
+    width: 100%;
+    aspect-ratio: 1 / 1;  /* carré automatique */
+    object-fit: cover;
+    border-radius: 12px;
+    margin-bottom: 0.8em;
+  }
+
+  .gift-card h2 {
+    font-size: 1em;
+    margin: 0.5em 0 0.3em;
+  }
+
+  .price {
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 0.6em;
+    font-size: 0.9em;
+  }
+
+  .btn {
+    display: inline-block;
+    padding: 0.6em 1em;
+    background: #4CAF50;
+    color: white;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 0.85em;
+    transition: background 0.2s ease;
+  }
+
+  .btn:hover {
+    background: #43a047;
+  }
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>Liste de cadeaux d'anniversaire de Guigui 🎁</h1>
+  <p>Prix en CAD 🇨🇦 et EUR 🇪🇺</p>
+</header>
+
+<div class="container">
+
+  <!-- Cadeau 1 -->
+  <div class="gift-card">
+    <img src="https://www.pokemoncenter.com/images/DAMRoot/High/10008/P10267_710E13092_01.jpg" alt="Rowlet Mug">
+    <h2>Rowlet Sculpted Mug</h2>
+    <div class="price">33,99 $ CAD ≈ 21,07 €</div>
+    <a href="https://www.pokemoncenter.com/en-ca/product/710E13092/rowlet-sculpted-mug" target="_blank" class="btn">Voir le cadeau</a>
+  </div>
+
+  <!-- Cadeau 2 -->
+  <div class="gift-card">
+    <img src="https://www.pokemoncenter.com/images/DAMRoot/High/10019/P10856_71-10025-101_01.jpg" alt="Cubone Mug">
+    <h2>Cubone Pokémon Halloween Mug</h2>
+    <div class="price">26,99 $ CAD ≈ 16,73 €</div>
+    <a href="https://www.pokemoncenter.com/en-ca/product/71-10025-101/cubone-pokemon-halloween-mug" target="_blank" class="btn">Voir le cadeau</a>
+  </div>
+
+  <!-- Cadeau 3 -->
+  <div class="gift-card">
+    <img src="https://www.pokemoncenter.com/images/DAMRoot/High/10015/P10483_71-10010-101_01.jpg" alt="Floral Forest Tray">
+    <h2>Floral Forest Pokémon Serving Tray</h2>
+    <div class="price">~33,99 $ CAD ≈ ~21,07 €</div>
+    <a href="https://www.pokemoncenter.com/en-ca/product/71-10010-101/floral-forest-pokemon-outdoor-dining-serving-tray" target="_blank" class="btn">Voir le cadeau</a>
+  </div>
+
+  <!-- Cadeau 4 -->
+  <div class="gift-card">
+    <img src="https://www.pokemoncenter.com/images/DAMRoot/High/10024/P11153_70-10623-101_03.jpg" alt="Leafeon Gloves">
+    <h2>Leafeon Holiday Green Knit Gloves</h2>
+    <div class="price">20,99 $ CAD ≈ 12,99 €</div>
+    <a href="https://www.pokemoncenter.com/en-ca/product/70-10623-101/leafeon-pokemon-holiday-green-knit-gloves-one-size-adult" target="_blank" class="btn">Voir le cadeau</a>
+  </div>
+
+</div>
+
+</body>
+</html>
